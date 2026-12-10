@@ -19,24 +19,7 @@ export const PROJECTS = [
     ],
   },
   {
-    num: '03', slug: 'mcp-pc-control', name: 'mcp-pc-control', kind: 'Serveur MCP',
-    desc: 'Un serveur MCP en Rust pour piloter le PC : souris, clavier, fenêtres, captures, presse-papier.',
-    tags: ['Rust', 'MCP'],
-    picto: [
-      '...#..........',
-      '...##.........',
-      '...#.#........',
-      '...#..#.......',
-      '...#...#......',
-      '...#....#.....',
-      '...#..####....',
-      '...#.#.#......',
-      '...##...#.....',
-      '...#.....#....',
-    ],
-  },
-  {
-    num: '04', slug: 'raycast-windows', name: 'raycast-windows', kind: 'Productivité',
+    num: '03', slug: 'raycast-windows', name: 'raycast-windows', kind: 'Productivité',
     desc: 'Un lanceur façon Raycast pour Windows : apps, fichiers et commandes au clavier.',
     tags: ['C#', 'Windows'],
     picto: [
@@ -53,7 +36,7 @@ export const PROJECTS = [
     ],
   },
   {
-    num: '05', slug: 'claude-messager', name: 'claude-messager', kind: 'Bot Discord',
+    num: '04', slug: 'claude-messager', name: 'claude-messager', kind: 'Bot Discord',
     desc: 'Un pont Discord pour Claude Code : notifications de fin de tâche et questions interactives.',
     tags: ['Node.js', 'Discord'],
     picto: [
@@ -70,7 +53,7 @@ export const PROJECTS = [
     ],
   },
   {
-    num: '06', slug: 'tourix', name: 'tourix', kind: 'Jeu web',
+    num: '05', slug: 'tourix', name: 'tourix', kind: 'Jeu web',
     desc: 'Un tower defense en HTML, CSS et JS pur, jouable directement dans le navigateur.',
     tags: ['JavaScript', 'Canvas'],
     picto: [
@@ -87,7 +70,7 @@ export const PROJECTS = [
     ],
   },
   {
-    num: '07', slug: 'rootdesktop', name: 'RootDesktop', kind: 'Compagnon de bureau',
+    num: '06', slug: 'rootdesktop', name: 'RootDesktop', kind: 'Compagnon de bureau',
     desc: "Un compagnon pixel art qui vit sur le bureau Windows : il marche sur les fenêtres, réagit et discute.",
     tags: ['Electron', 'Gemini'],
     picto: [
@@ -101,6 +84,23 @@ export const PROJECTS = [
       '#....#..#....#',
       '#............#',
       '##############',
+    ],
+  },
+  {
+    num: '07', slug: 'photos', name: 'photos', kind: 'Portfolio photo',
+    desc: 'Mon portfolio photo, avec les miniatures générées automatiquement, en HTML, CSS et JS pur.',
+    tags: ['JavaScript', 'Python'],
+    picto: [
+      '..............',
+      '....####......',
+      '.############.',
+      '.#..........#.',
+      '.#...####...#.',
+      '.#..#....#..#.',
+      '.#..#....#..#.',
+      '.#...####...#.',
+      '.#..........#.',
+      '.############.',
     ],
   },
 ];
